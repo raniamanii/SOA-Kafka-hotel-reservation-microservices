@@ -1,5 +1,9 @@
 node_modules/
 *.db
+*.db-wal
+*.db-shm
 *.json.bak
 .env
 .DS_Store
+{api-gateway/
+*.log

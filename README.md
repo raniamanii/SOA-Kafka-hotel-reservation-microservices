@@ -222,6 +222,6 @@ mutation {
 
 ## 👥 Équipe
 
-- Membre 1 : ...
-- Membre 2 : ...
+- Rania Mani — raniamanii
+- Yassmine Benaicha — yassmine
 "# SOA-Kafka-hotel-reservation-microservices" 
